@@ -7,11 +7,11 @@
     const world = validWorlds.has(requested) ? requested : 'neutral';
     if (world === previousWorld) return;
     previousWorld = world;
-    const href = new URL(`header-hat-${world}-105.png`, assetBase).href;
+    const href = new URL(`tab-hat-${world}-110.png`, assetBase).href;
     const icons = document.head.querySelectorAll('link[rel="icon"]');
     for (const icon of icons) {
       icon.type = 'image/png';
-      icon.sizes = '256x256';
+      icon.sizes = '96x96';
       icon.href = href;
     }
   };

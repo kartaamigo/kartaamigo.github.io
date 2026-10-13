@@ -133,3 +133,5 @@ body[data-world=photography] .photography-world a:hover,body[data-world=photogra
 /* Brown hat replaces the photographer profile-card symbol. */
 .photography-world .photography-symbol-frame{align-self:start}
 .photography-world .photography-symbol-frame .photography-symbol{position:static;inset:auto;width:190px;height:auto;max-width:100%;object-fit:contain;object-position:center}
+
+.photography-lightbox>img{background-size:contain;background-position:center;background-repeat:no-repeat}

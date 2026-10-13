@@ -58,7 +58,7 @@
  document.body.classList.add('world-entered');
  const fonts=document.createElement('link');
  fonts.rel='stylesheet';
- fonts.href=new URL('../shared-fonts/fonts.css',document.currentScript.src).href;
+ fonts.href=new URL('../shared-fonts/fonts.css?v=compact-110',document.currentScript.src).href;
  fonts.media='print';
  fonts.onload=()=>{fonts.media='all'};
  document.head.append(fonts);

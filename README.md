@@ -80,3 +80,5 @@ python -m http.server 8080
 [kartaamigo.github.io](https://kartaamigo.github.io/)
 
 </div>
+
+<!-- Maintenance: after editing source CSS/JS, run python build-portfolio-bundles.py to rebuild generated entry bundles and their cache versions. -->

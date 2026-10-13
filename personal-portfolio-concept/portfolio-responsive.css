@@ -103,7 +103,7 @@ body[data-world]>header>.wordmark,body:not([data-world])>header>.identity{transf
 @media(max-width:800px){body[data-world]>header>.wordmark,body:not([data-world])>header>.identity{transform:translateX(-6px)}}
 
 /* Header logo follows the selected portfolio section. */
-body{--header-hat:url('assets/header-hat-neutral-105.png')}
-body[data-world=art]{--header-hat:url('assets/header-hat-art-105.png')}
-body[data-world=digital]{--header-hat:url('assets/header-hat-digital-105.png')}
-body[data-world=photography]{--header-hat:url('assets/header-hat-photography-105.png')}
+body{--header-hat:url('assets/header-hat-neutral-110.webp')}
+body[data-world=art]{--header-hat:url('assets/header-hat-art-110.webp')}
+body[data-world=digital]{--header-hat:url('assets/header-hat-digital-110.webp')}
+body[data-world=photography]{--header-hat:url('assets/header-hat-photography-110.webp')}
