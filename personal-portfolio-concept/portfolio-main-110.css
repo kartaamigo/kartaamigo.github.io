@@ -705,12 +705,10 @@ body[data-studio=compact] .studio-greeting small{font-size:9px}
 body[data-studio=compact][data-world=neutral] .hero{background:#303238!important}
 body[data-studio=compact] .studio-center:after,body[data-studio=compact] .studio-icon,body[data-studio=compact] .studio-screen{display:none}
 body[data-studio=compact] .studio-hat{left:37%;top:14%;width:26%;height:17%;transform:none}
-@media(prefers-reduced-motion:no-preference){
- body[data-studio=compact][data-world=neutral] .studio-center{animation:designer-levitate 5.5s ease-in-out infinite}
-}
+body[data-studio=compact][data-world=neutral] .studio-center{animation:designer-levitate 4.5s ease-in-out infinite!important}
 @keyframes designer-levitate{
- 0%,100%{transform:translate(-50%,-50%) rotate(-.7deg)}
- 50%{transform:translate(-50%,calc(-50% - 16px)) rotate(.7deg)}
+ 0%,100%{transform:translate(-50%,-50%) rotate(-1deg)}
+ 50%{transform:translate(-50%,calc(-50% - 30px)) rotate(1deg)}
 }
 
 @media(prefers-reduced-motion:no-preference){
