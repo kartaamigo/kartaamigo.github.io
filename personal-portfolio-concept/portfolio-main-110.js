@@ -605,10 +605,9 @@ window.addEventListener('pageshow', event => { if (event.persisted) choose('neut
   greeting.inert = true;
   function fitGreeting() {
     const headerBottom = document.querySelector('body>header').getBoundingClientRect().bottom;
-    const minimumTop = Math.max(20, headerBottom + 20);
-    const bottom = stage.getBoundingClientRect().top + greeting.offsetTop + greeting.offsetHeight;
-    const fit = Math.min(1, Math.max(.55, (bottom - minimumTop) / greeting.offsetHeight));
-    greeting.style.setProperty('--greeting-fit', fit.toFixed(4));
+    const stageTop = stage.getBoundingClientRect().top;
+    greeting.style.bottom = 'auto';
+    greeting.style.top = Math.round(Math.max(headerBottom + 12 - stageTop, -greeting.offsetHeight + stage.offsetHeight * .04)) + 'px';
   }
   function show(open) {
     clearTimeout(closeTimer);
