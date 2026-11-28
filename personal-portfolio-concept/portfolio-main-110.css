@@ -702,16 +702,21 @@ body[data-studio=compact] .studio-greeting small{font-size:9px}
 }
 
 /* Home illustration on darker graphite. */
-body[data-studio=compact][data-world=neutral] .hero{background:#42454a!important}
+body[data-studio=compact][data-world=neutral] .hero{background:#303238!important}
 body[data-studio=compact] .studio-center:after,body[data-studio=compact] .studio-icon,body[data-studio=compact] .studio-screen{display:none}
 body[data-studio=compact] .studio-hat{left:37%;top:14%;width:26%;height:17%;transform:none}
 @media(prefers-reduced-motion:no-preference){
- body[data-studio=compact][data-world=neutral] .studio-center{animation:designer-levitate 8s ease-in-out infinite}
+ body[data-studio=compact][data-world=neutral] .studio-center{animation:designer-levitate 5.5s ease-in-out infinite}
 }
 @keyframes designer-levitate{
- 0%,100%{transform:translate(-50%,-50%) rotate(-.35deg)}
- 50%{transform:translate(-50%,calc(-50% - 9px)) rotate(.35deg)}
+ 0%,100%{transform:translate(-50%,-50%) rotate(-.7deg)}
+ 50%{transform:translate(-50%,calc(-50% - 16px)) rotate(.7deg)}
 }
+
+@media(prefers-reduced-motion:no-preference){
+ body[data-studio=compact] .studio-base{transform:translate(var(--designer-x,0px),var(--designer-y,0px));transition:transform .65s ease-out}
+}
+
 
 /* personal-portfolio-concept/photography-world.css */
 .photography-entry{position:absolute;left:5%;bottom:115px;z-index:8;display:flex;flex-direction:column;align-items:center;width:27%;max-width:340px;padding:0;gap:8px}
@@ -1042,3 +1047,7 @@ body[data-world=photography]{--header-hat:url("assets/header-hat-photography-110
 body[data-studio=compact] .studio-camera{left:70%;top:15%;width:20%;height:18%}
 body[data-studio=compact] .studio-camera-glow{display:none}
 body[data-studio=compact] .studio-camera span{bottom:100%;left:0;font-size:10px}
+
+/* Frame the supplied sketch at the waist, preserving the original image. */
+body[data-world=art] .portfolio-content .portrait.portrait-drawing{overflow:hidden;aspect-ratio:2/3;align-self:center}
+body[data-world=art] .portfolio-content .portrait.portrait-drawing img{width:177%;max-width:none;height:auto;margin-left:-38.5%;display:block}

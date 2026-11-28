@@ -651,6 +651,22 @@ window.addEventListener('pageshow', event => { if (event.persisted) choose('neut
   addEventListener('resize', () => { if (!greeting.hidden) fitGreeting(); });
 })();
 
+(() => {
+ const stage=document.querySelector('.studio-center');
+ const hero=document.querySelector('.hero');
+ const allowed=matchMedia('(prefers-reduced-motion: no-preference) and (pointer: fine)');
+ if(!stage||!hero)return;
+ hero.addEventListener('pointermove',event=>{
+  if(!allowed.matches||document.body.dataset.world!=='neutral')return;
+  const box=hero.getBoundingClientRect();
+  stage.style.setProperty('--designer-x',((event.clientX-box.left)/box.width*2-1)*9+'px');
+  stage.style.setProperty('--designer-y',((event.clientY-box.top)/box.height*2-1)*6+'px');
+ },{passive:true});
+ function reset(){stage.style.removeProperty('--designer-x');stage.style.removeProperty('--designer-y');}
+ hero.addEventListener('pointerleave',reset);
+ allowed.addEventListener('change',reset);
+})();
+
 ;
 /* personal-portfolio-concept/photography-world.js */
 (() => {
