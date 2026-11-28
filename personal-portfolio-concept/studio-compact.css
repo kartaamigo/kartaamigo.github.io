@@ -17,7 +17,7 @@ body[data-studio=compact] .studio-greeting small{font-size:9px}
 }
 
 /* Home illustration on darker graphite. */
-body[data-studio=compact][data-world=neutral] .hero{background:#303238!important}
+body[data-studio=compact][data-world=neutral] .hero{background:#232529!important}
 body[data-studio=compact] .studio-center:after,body[data-studio=compact] .studio-icon,body[data-studio=compact] .studio-screen{display:none}
 body[data-studio=compact] .studio-hat{left:37%;top:14%;width:26%;height:17%;transform:none}
 body[data-studio=compact][data-world=neutral] .studio-center{animation:designer-levitate 8s ease-in-out infinite!important}
@@ -29,5 +29,6 @@ body[data-studio=compact][data-world=neutral] .studio-center{animation:designer-
 @media(prefers-reduced-motion:no-preference){
  body[data-studio=compact] .studio-base{transform:translate(var(--designer-x,0px),var(--designer-y,0px));transition:transform .65s ease-out}
 }
+
 
 
