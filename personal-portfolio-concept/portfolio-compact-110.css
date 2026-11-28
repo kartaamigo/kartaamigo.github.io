@@ -701,6 +701,16 @@ body[data-studio=compact] .studio-greeting small{font-size:9px}
   body[data-studio=compact] .studio-greeting{left:5%;bottom:98%;max-width:82vw}
 }
 
+/* Home illustration and light graphite background. */
+body[data-studio=compact][data-world=neutral] .hero{background:#686b70!important}
+body[data-studio=compact] .studio-center:after,body[data-studio=compact] .studio-icon,body[data-studio=compact] .studio-screen{display:none}
+body[data-studio=compact] .studio-hat{left:37%;top:14%;width:26%;height:17%;transform:none}
+
+/* Home illustration and light graphite background. */
+body[data-studio=compact][data-world=neutral] .hero{background:#686b70!important}
+body[data-studio=compact] .studio-center:after,body[data-studio=compact] .studio-icon,body[data-studio=compact] .studio-screen{display:none}
+body[data-studio=compact] .studio-hat{left:37%;top:14%;width:26%;height:17%;transform:none}
+
 /* personal-portfolio-concept/photography-world.css */
 .photography-entry{position:absolute;left:5%;bottom:115px;z-index:8;display:flex;flex-direction:column;align-items:center;width:27%;max-width:340px;padding:0;gap:8px}
 .photography-entry .folder-launch{height:200px}
@@ -1026,3 +1036,7 @@ body{--header-hat:url("assets/header-hat-neutral-110.webp")}
 body[data-world=art]{--header-hat:url("assets/header-hat-art-110.webp")}
 body[data-world=digital]{--header-hat:url("assets/header-hat-digital-110.webp")}
 body[data-world=photography]{--header-hat:url("assets/header-hat-photography-110.webp")}
+/* Match the photo link to the camera in the new home illustration. */
+body[data-studio=compact] .studio-camera{left:70%;top:15%;width:20%;height:18%}
+body[data-studio=compact] .studio-camera-glow{display:none}
+body[data-studio=compact] .studio-camera span{bottom:100%;left:0;font-size:10px}

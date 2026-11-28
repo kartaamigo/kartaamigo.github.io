@@ -15,3 +15,13 @@ body[data-studio=compact] .studio-greeting small{font-size:9px}
   body[data-studio=compact] .folder-choices{top:75%}
   body[data-studio=compact] .studio-greeting{left:5%;bottom:98%;max-width:82vw}
 }
+
+/* Home illustration and light graphite background. */
+body[data-studio=compact][data-world=neutral] .hero{background:#686b70!important}
+body[data-studio=compact] .studio-center:after,body[data-studio=compact] .studio-icon,body[data-studio=compact] .studio-screen{display:none}
+body[data-studio=compact] .studio-hat{left:37%;top:14%;width:26%;height:17%;transform:none}
+
+/* Home illustration and light graphite background. */
+body[data-studio=compact][data-world=neutral] .hero{background:#686b70!important}
+body[data-studio=compact] .studio-center:after,body[data-studio=compact] .studio-icon,body[data-studio=compact] .studio-screen{display:none}
+body[data-studio=compact] .studio-hat{left:37%;top:14%;width:26%;height:17%;transform:none}
