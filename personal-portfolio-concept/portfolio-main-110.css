@@ -719,6 +719,8 @@ body[data-studio=compact][data-world=neutral] .studio-center{animation:designer-
 
 
 
+body[data-studio=compact][data-world=neutral] #hero-caption{display:none!important}
+
 /* personal-portfolio-concept/photography-world.css */
 .photography-entry{position:absolute;left:5%;bottom:115px;z-index:8;display:flex;flex-direction:column;align-items:center;width:27%;max-width:340px;padding:0;gap:8px}
 .photography-entry .folder-launch{height:200px}

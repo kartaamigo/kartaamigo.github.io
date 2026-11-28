@@ -33,3 +33,5 @@ body[data-studio=compact][data-world=neutral] .studio-center{animation:designer-
 
 
 
+
+body[data-studio=compact][data-world=neutral] #hero-caption{display:none!important}
