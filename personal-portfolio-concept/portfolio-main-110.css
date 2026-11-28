@@ -706,13 +706,14 @@ body[data-studio=compact][data-world=neutral] .hero{background:#101012!important
 body[data-studio=compact] .studio-center:after,body[data-studio=compact] .studio-icon,body[data-studio=compact] .studio-screen{display:none}
 body[data-studio=compact] .studio-hat{left:37%;top:14%;width:26%;height:17%;transform:none}
 body[data-studio=compact][data-world=neutral] .studio-center{animation:none!important}
-body[data-studio=compact][data-world=neutral] .studio-base{animation:designer-crisp-float 4s steps(10,end) infinite alternate!important;transform:none!important;filter:none!important;transition:none;will-change:auto}
-@keyframes designer-crisp-float{
- from{top:0}
- to{top:-10px}
+body[data-studio=compact][data-world=neutral] .studio-base{animation:designer-smooth-float 8s ease-in-out infinite!important;filter:none!important;transition:none;will-change:transform}
+@keyframes designer-smooth-float{
+ 0%,100%{transform:translate3d(0,0,0)}
+ 50%{transform:translate3d(0,-8px,0)}
 }
 body[data-studio=compact] .studio-greeting{transform:none!important;transition:opacity .2s ease;backdrop-filter:none;background:#191b22}
 body[data-studio=compact][data-world=neutral] #hero-caption{display:none!important}
+
 
 /* personal-portfolio-concept/photography-world.css */
 .photography-entry{position:absolute;left:5%;bottom:115px;z-index:8;display:flex;flex-direction:column;align-items:center;width:27%;max-width:340px;padding:0;gap:8px}
