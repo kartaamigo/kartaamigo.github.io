@@ -706,10 +706,10 @@ body[data-studio=compact][data-world=neutral] .hero{background:#101012!important
 body[data-studio=compact] .studio-center:after,body[data-studio=compact] .studio-icon,body[data-studio=compact] .studio-screen{display:none}
 body[data-studio=compact] .studio-hat{left:37%;top:14%;width:26%;height:17%;transform:none}
 body[data-studio=compact][data-world=neutral] .studio-center{animation:none!important}
-body[data-studio=compact][data-world=neutral] .studio-base{animation:designer-image-levitate 8s ease-in-out infinite!important}
-@keyframes designer-image-levitate{
- 0%,100%{transform:translate(var(--designer-x,0px),var(--designer-y,0px)) rotate(-.2deg)}
- 50%{transform:translate(var(--designer-x,0px),calc(var(--designer-y,0px) - 10px)) rotate(.2deg)}
+body[data-studio=compact][data-world=neutral] .studio-base{animation:designer-crisp-float 4s steps(10,end) infinite alternate!important;transform:none!important;filter:none!important;transition:none;will-change:auto}
+@keyframes designer-crisp-float{
+ from{top:0}
+ to{top:-10px}
 }
 body[data-studio=compact] .studio-greeting{transform:none!important;transition:opacity .2s ease;backdrop-filter:none;background:#191b22}
 body[data-studio=compact][data-world=neutral] #hero-caption{display:none!important}
